@@ -1,1 +1,1 @@
-This is the starting grounds of my portfolio for Detection as code, I will share detections I create here, hopefully this will serve as a time-capsule on how detection evolves for me personally and overall.
+This is the starting grounds of my portfolio for Detection as code, I will share detections I create here, hopefully this will serve as a time-capsule on how detection evolves for me personally and how it changes in an overarching fashion.
